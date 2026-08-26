@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100c0f" />
+  <meta name="description" content="Complete Growth, Lead Management & WhatsApp Automation Proposal for Makeover by Kratika, Satna." />
+  <title>Makeover by Kratika — Complete Growth Solution</title>
+  <style>
+    :root{
+      --bg:#0d0a0c;
+      --bg-soft:#151014;
+      --card:#1a1419;
+      --card-2:#211820;
+      --text:#fff9fb;
+      --muted:#cbbdc5;
+      --line:rgba(255,255,255,.09);
+      --pink:#ff6fae;
+      --rose:#ea4f8d;
+      --blush:#ffb9d3;
+      --gold:#f2d28d;
+      --green:#7bdab2;
+      --shadow:0 26px 80px rgba(0,0,0,.36);
+      --radius:26px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--text);
+      line-height:1.6;
+      overflow-x:hidden;
+      background:
+        radial-gradient(circle at 8% 5%, rgba(255,111,174,.15), transparent 28%),
+        radial-gradient(circle at 94% 12%, rgba(242,210,141,.09), transparent 23%),
+        linear-gradient(180deg,#0b080a 0%,#120d11 47%,#0d0a0c 100%);
+    }
+
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1180px,calc(100% - 36px));margin:auto}
+    .muted{color:var(--muted)}
+
+    .nav{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter:blur(18px);
+      -webkit-backdrop-filter:blur(18px);
+      background:rgba(13,10,12,.76);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.1px;min-width:0}
+    .brand-mark{
+      width:42px;height:42px;border-radius:14px;flex:0 0 auto;
+      display:grid;place-items:center;
+      color:#1d0e16;font-weight:950;font-size:18px;
+      background:linear-gradient(135deg,var(--pink),var(--gold));
+      box-shadow:0 10px 30px rgba(255,111,174,.18);
+    }
+    .brand-copy{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .brand-copy small{display:block;color:var(--muted);font-weight:650;font-size:10.5px;letter-spacing:1px;text-transform:uppercase}
+    .nav-cta{padding:11px 16px;border-radius:999px;background:#fff;color:#160e12;font-size:13px;font-weight:850;white-space:nowrap}
+
+    .hero{padding:88px 0 62px;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.14fr .86fr;gap:46px;align-items:center}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:7px 12px;border-radius:999px;
+      border:1px solid rgba(255,111,174,.24);
+      background:rgba(255,111,174,.08);
+      color:#ffd6e7;font-size:12px;font-weight:850;text-transform:uppercase;letter-spacing:1.25px;
+    }
+    h1{font-size:clamp(44px,7vw,86px);line-height:.98;letter-spacing:-3.6px;margin:20px 0 22px;max-width:880px}
+    .gradient-text{background:linear-gradient(90deg,#fff 0%,#ffb2d2 48%,#f2d28d 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:760px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:14px;font-weight:850;border:1px solid var(--line);transition:.22s ease}
+    .btn.primary{background:linear-gradient(135deg,var(--pink),#ff9fc8);color:#210e17;box-shadow:0 16px 40px rgba(255,111,174,.20)}
+    .btn.secondary{background:rgba(255,255,255,.045)}
+    .btn:hover{transform:translateY(-2px)}
+
+    .hero-card{
+      position:relative;overflow:hidden;
+      padding:28px;border-radius:32px;
+      border:1px solid rgba(255,255,255,.10);
+      background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.032));
+      box-shadow:var(--shadow);
+    }
+    .hero-card:before{
+      content:"";position:absolute;width:230px;height:230px;border-radius:50%;
+      right:-85px;top:-95px;background:rgba(255,111,174,.12);filter:blur(18px);
+    }
+    .package-label{position:relative;color:#ffd4e6;font-weight:850;font-size:12px;text-transform:uppercase;letter-spacing:1.2px}
+    .hero-card h3{position:relative;font-size:32px;line-height:1.08;letter-spacing:-1px;margin:10px 0 8px}
+    .hero-card>p{position:relative;font-size:15px;margin:0;color:var(--muted)}
+    .mini-list{position:relative;display:grid;gap:11px;margin-top:20px}
+    .mini-list div{display:flex;gap:10px;align-items:flex-start;color:#f7ebf1;font-size:14px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--pink);margin-top:8px;flex:0 0 auto}
+
+    section{padding:72px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}
+    .section-head h2{margin:0;font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-2px;max-width:640px}
+    .section-head p{margin:0;color:var(--muted);max-width:560px}
+
+    .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .pillar{padding:28px;border-radius:var(--radius);border:1px solid rgba(255,111,174,.17);background:linear-gradient(145deg,rgba(255,111,174,.10),rgba(242,210,141,.045))}
+    .pillar .num{font-size:12px;text-transform:uppercase;letter-spacing:1.3px;color:#e8b8cc;font-weight:850}
+    .pillar h3{font-size:25px;margin:9px 0 14px}
+    .clean-list{list-style:none;padding:0;margin:0;display:grid;gap:10px;color:var(--muted)}
+    .clean-list li{display:flex;gap:10px}
+    .clean-list li:before{content:"✓";color:var(--green);font-weight:950}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:24px;border-radius:22px;background:linear-gradient(180deg,var(--card),#171115);border:1px solid var(--line);min-height:210px;transition:.23s ease}
+    .service:hover{transform:translateY(-4px);border-color:rgba(255,111,174,.22)}
+    .icon{width:44px;height:44px;border-radius:14px;background:rgba(255,111,174,.11);display:grid;place-items:center;font-size:20px;font-weight:900;margin-bottom:18px;color:#ffd7e7}
+    .service h3{margin:0 0 8px;font-size:19px}
+    .service p{margin:0;color:var(--muted);font-size:14px}
+
+    .whatsapp-shell{
+      border:1px solid rgba(123,218,178,.22);
+      background:linear-gradient(145deg,rgba(123,218,178,.09),rgba(255,255,255,.025));
+      border-radius:32px;padding:30px;box-shadow:var(--shadow);
+    }
+    .wa-top{display:grid;grid-template-columns:1fr .9fr;gap:24px;align-items:start}
+    .wa-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border-radius:999px;background:rgba(123,218,178,.10);border:1px solid rgba(123,218,178,.22);font-size:12px;font-weight:850;color:#bff4dc;text-transform:uppercase;letter-spacing:1px}
+    .wa-top h3{font-size:clamp(30px,4vw,46px);line-height:1.06;letter-spacing:-1.5px;margin:15px 0 12px}
+    .wa-top p{color:var(--muted);margin:0}
+    .wa-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .wa-item{padding:15px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid var(--line);font-size:13px;color:#f4e9ee}
+    .wa-item strong{display:block;color:#fff;margin-bottom:3px;font-size:14px}
+    .wa-note{margin-top:22px;padding:16px 18px;border-radius:16px;background:rgba(0,0,0,.16);border:1px solid rgba(123,218,178,.15);font-size:13px;color:#d8cdd2}
+
+    .funnel{padding:30px;border:1px solid var(--line);border-radius:30px;background:rgba(255,255,255,.025)}
+    .journey{display:grid;grid-template-columns:repeat(9,auto);gap:10px;align-items:center;justify-content:space-between}
+    .flow-step{padding:17px 12px;text-align:center;border-radius:17px;background:var(--card);border:1px solid var(--line);font-weight:850;font-size:12.5px;min-height:78px;display:grid;place-items:center;min-width:105px}
+    .arrow{color:#d893af;font-weight:950;text-align:center}
+
+    .crm-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .panel{padding:28px;border-radius:26px;background:var(--card);border:1px solid var(--line)}
+    .panel h3{font-size:26px;margin:0 0 14px;letter-spacing:-.7px}
+    .panel p{color:var(--muted);margin:0}
+    .tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+    .tag{padding:8px 11px;border-radius:999px;background:rgba(255,255,255,.055);border:1px solid var(--line);font-size:12.5px;color:#f5e8ee}
+    .highlight{color:#ffd2e4!important;font-weight:850!important;margin-top:18px!important}
+
+    .table-wrap{overflow:auto;border-radius:24px;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
+    table{width:100%;border-collapse:collapse;min-width:760px;background:var(--card)}
+    th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line)}
+    th{font-size:11.5px;text-transform:uppercase;letter-spacing:1.1px;color:#ebceda;background:#211820}
+    td{color:#efe3e9}
+    tr:last-child td{border-bottom:0}
+    td:last-child{font-weight:850;color:#ffd8e8}
+
+    .kpi-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+    .kpi{padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+    .kpi strong{display:block;font-size:23px;margin-bottom:4px;letter-spacing:-.4px}
+    .kpi span{color:var(--muted);font-size:13px}
+
+    .cta{padding:72px 0 52px}
+    .cta-box{text-align:center;padding:54px 26px;border-radius:34px;background:linear-gradient(135deg,rgba(255,111,174,.15),rgba(242,210,141,.08));border:1px solid rgba(255,255,255,.1)}
+    .cta-box h2{font-size:clamp(36px,6vw,62px);line-height:1.02;letter-spacing:-2.5px;margin:0 0 14px}
+    .cta-box p{color:var(--muted);max-width:760px;margin:0 auto}
+
+    .investment{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+    .investment-card{padding:35px;border-radius:30px;border:1px solid rgba(255,111,174,.23);background:linear-gradient(145deg,rgba(255,111,174,.14),rgba(255,255,255,.035));box-shadow:var(--shadow)}
+    .investment-card h2{font-size:clamp(40px,5vw,60px);line-height:1;letter-spacing:-2px;margin:12px 0 14px}
+    .investment-card p{color:var(--muted);margin:0}
+    .note{padding:28px;border-radius:30px;background:var(--card);border:1px solid var(--line)}
+    .note h3{margin:0 0 12px;font-size:23px}
+    .note p{color:var(--muted);margin:0 0 12px}
+    .note p:last-child{margin-bottom:0}
+
+    footer{padding:26px 0 38px;border-top:1px solid var(--line);color:#9f9299;font-size:12.5px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+    .reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
+    .reveal.show{opacity:1;transform:none}
+
+    @media (max-width:1020px){
+      .hero-grid,.investment,.crm-grid,.wa-top{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .pillars{grid-template-columns:1fr}
+      .kpi-grid{grid-template-columns:repeat(2,1fr)}
+      .journey{grid-template-columns:1fr}
+      .arrow{transform:rotate(90deg)}
+      .flow-step{min-width:0}
+    }
+
+    @media (max-width:680px){
+      .wrap{width:min(100% - 24px,1180px)}
+      .nav-inner{padding:12px 0}
+      .brand-mark{width:38px;height:38px}
+      .brand-copy{font-size:14px}
+      .brand-copy small{font-size:9px}
+      .nav-cta{display:none}
+      .hero{padding:56px 0 36px}
+      h1{letter-spacing:-2.1px;margin-top:16px}
+      .hero-actions{display:grid;grid-template-columns:1fr}
+      .btn{width:100%}
+      .hero-card{padding:22px}
+      section{padding:54px 0}
+      .section-head{align-items:start;flex-direction:column;gap:12px}
+      .grid,.kpi-grid,.wa-list{grid-template-columns:1fr}
+      .service{min-height:0}
+      .whatsapp-shell{padding:22px}
+      .funnel{padding:20px}
+      .investment-card,.note{padding:24px}
+      .cta{padding-top:50px}
+      .cta-box{padding:38px 20px}
+      .footer-inner{display:grid;gap:6px}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .reveal{opacity:1;transform:none;transition:none}
+      .btn,.service{transition:none}
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-inner">
+      <div class="brand">
+        <div class="brand-mark">K</div>
+        <div class="brand-copy">Makeover by Kratika<small>Growth & Automation Proposal • Satna</small></div>
+      </div>
+      <a class="nav-cta" href="#solution">Explore Growth Plan</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Complete Salon Growth Ecosystem</span>
+          <h1>Not just social media.<br><span class="gradient-text">A complete growth engine.</span></h1>
+          <p>A connected monthly growth solution for <strong>Makeover by Kratika</strong> — combining content, Meta advertising, WhatsApp API automation, lead management, CRM workflows, local visibility, customer retention and performance tracking.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#solution">Explore the solution ↓</a>
+            <a class="btn secondary" href="#deliverables">View monthly scope</a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal">
+          <div class="package-label">Integrated Growth Management</div>
+          <h3>One connected system for every stage of the customer journey.</h3>
+          <p>From first discovery to enquiry, follow-up, booking, service experience, review and repeat visit.</p>
+          <div class="mini-list">
+            <div><span class="dot"></span><span>Content, Reels & Social Media</span></div>
+            <div><span class="dot"></span><span>Meta Ads & Local Lead Generation</span></div>
+            <div><span class="dot"></span><span>WhatsApp API & Automated Follow-ups</span></div>
+            <div><span class="dot"></span><span>CRM & Lead Pipeline Management</span></div>
+            <div><span class="dot"></span><span>Google, Reviews & Customer Retention</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Built around three things that matter.</h2>
+          <p>The strategy connects marketing and operations so every activity contributes toward more visibility, stronger conversion and better customer retention.</p>
+        </div>
+        <div class="pillars">
+          <div class="pillar reveal">
+            <div class="num">01 • Attract</div>
+            <h3>Bring the right people in.</h3>
+            <ul class="clean-list">
+              <li>Strategic social media content</li>
+              <li>Reels designed for local discovery</li>
+              <li>Meta campaigns for high-intent services</li>
+            </ul>
+          </div>
+          <div class="pillar reveal">
+            <div class="num">02 • Convert</div>
+            <h3>Turn enquiries into bookings.</h3>
+            <ul class="clean-list">
+              <li>WhatsApp API enquiry workflows</li>
+              <li>Lead tracking inside the salon CRM</li>
+              <li>Appointment-focused follow-up</li>
+            </ul>
+          </div>
+          <div class="pillar reveal">
+            <div class="num">03 • Retain</div>
+            <h3>Bring customers back.</h3>
+            <ul class="clean-list">
+              <li>Review and reputation building</li>
+              <li>Customer reactivation campaigns</li>
+              <li>Repeat-service and seasonal follow-ups</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Everything managed under one roof.</h2>
+          <p>Every service works as part of one growth system — not as disconnected marketing activities.</p>
+        </div>
+
+        <div class="grid">
+          <article class="service reveal"><div class="icon">01</div><h3>Social Media Strategy</h3><p>Monthly content direction around salon services, transformations, authority, trust, trends, offers and booking-focused communication.</p></article>
+          <article class="service reveal"><div class="icon">02</div><h3>Reels & Content</h3><p>Approx. 8 reels plus 8–12 posts/carousels, editing, captions and posting with strong local and service-led positioning.</p></article>
+          <article class="service reveal"><div class="icon">03</div><h3>Meta Ads</h3><p>Campaign management for bridal, party makeup, salon services, offers, retargeting and enquiry generation across Satna.</p></article>
+          <article class="service reveal"><div class="icon">04</div><h3>Lead Management</h3><p>Every enquiry is captured into a structured pipeline so no Instagram, ad or WhatsApp lead is forgotten or lost.</p></article>
+          <article class="service reveal"><div class="icon">05</div><h3>WhatsApp API Automation</h3><p>Automated enquiry acknowledgement, appointment reminders, follow-ups, review requests and customer reactivation workflows.</p></article>
+          <article class="service reveal"><div class="icon">06</div><h3>Salon CRM Integration</h3><p>Connect lead sources, customer stages, appointment status and follow-up actions with the existing salon management application.</p></article>
+          <article class="service reveal"><div class="icon">07</div><h3>Customer Retention</h3><p>Repeat-service reminders, seasonal campaigns, customer reactivation and personalised follow-up opportunities.</p></article>
+          <article class="service reveal"><div class="icon">08</div><h3>Google Local Growth</h3><p>Google Business optimisation, fresh updates, service positioning and stronger discovery for local high-intent searches.</p></article>
+          <article class="service reveal"><div class="icon">09</div><h3>Reviews & Reporting</h3><p>Review-generation workflows plus monthly reporting focused on enquiries, appointments, conversions, customer sources and repeat business.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="whatsapp">
+      <div class="wrap">
+        <div class="whatsapp-shell reveal">
+          <div class="wa-top">
+            <div>
+              <span class="wa-badge">WhatsApp API + CRM Integration</span>
+              <h3>Turn WhatsApp into a structured conversion channel.</h3>
+              <p>Instead of handling every enquiry manually, the WhatsApp layer can be connected with the salon management system to create faster responses, cleaner follow-up and better visibility across the customer journey.</p>
+            </div>
+            <div class="wa-list">
+              <div class="wa-item"><strong>Instant Enquiry Acknowledgement</strong>New leads receive a professional first response immediately.</div>
+              <div class="wa-item"><strong>Lead Capture in CRM</strong>Enquiries can be pushed into a structured lead pipeline.</div>
+              <div class="wa-item"><strong>Appointment Confirmation</strong>Booking details can be sent automatically after confirmation.</div>
+              <div class="wa-item"><strong>Appointment Reminders</strong>Reduce missed appointments with timely reminders.</div>
+              <div class="wa-item"><strong>Follow-up Sequences</strong>Interested leads can be followed up based on defined stages.</div>
+              <div class="wa-item"><strong>Post-Service Review Request</strong>Customers can be nudged to share feedback after their visit.</div>
+              <div class="wa-item"><strong>Customer Reactivation</strong>Reconnect with inactive customers using relevant campaigns.</div>
+              <div class="wa-item"><strong>Seasonal Campaigns</strong>Use approved messaging flows for bridal, festive and service offers.</div>
+            </div>
+          </div>
+          <div class="wa-note"><strong>Important:</strong> WhatsApp API setup, CRM integration and workflow management are included in the growth solution. Any platform messaging charges, approved template charges or third-party infrastructure costs, where applicable, remain separate.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>From attention to appointment — and beyond.</h2>
+          <p>The customer journey is designed as one connected flow, making it easier to see what is working and where every lead stands.</p>
+        </div>
+        <div class="funnel reveal">
+          <div class="journey">
+            <div class="flow-step">Instagram / Facebook</div><div class="arrow">→</div>
+            <div class="flow-step">Content + Meta Ads</div><div class="arrow">→</div>
+            <div class="flow-step">WhatsApp API</div><div class="arrow">→</div>
+            <div class="flow-step">Salon CRM</div><div class="arrow">→</div>
+            <div class="flow-step">Follow-up & Booking</div>
+          </div>
+          <div style="height:16px"></div>
+          <div class="journey">
+            <div class="flow-step">Appointment</div><div class="arrow">→</div>
+            <div class="flow-step">Service / Conversion</div><div class="arrow">→</div>
+            <div class="flow-step">Review Request</div><div class="arrow">→</div>
+            <div class="flow-step">Retention Campaign</div><div class="arrow">→</div>
+            <div class="flow-step">Repeat Customer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap crm-grid">
+        <div class="panel reveal">
+          <h3>Built around the salon management app.</h3>
+          <p>Because the salon already has a custom management application, marketing can connect directly with operations — creating a major advantage over ordinary social media management.</p>
+          <div class="tags">
+            <span class="tag">New Lead</span><span class="tag">Contacted</span><span class="tag">Interested</span><span class="tag">Appointment Booked</span><span class="tag">Visited</span><span class="tag">Converted</span><span class="tag">Follow-up</span><span class="tag">Lost</span>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3>Know exactly where customers come from.</h3>
+          <p>Every enquiry can be tagged by source so future marketing decisions are based on actual business results.</p>
+          <div class="tags">
+            <span class="tag">Instagram Organic</span><span class="tag">Meta Ads</span><span class="tag">WhatsApp</span><span class="tag">Google</span><span class="tag">Referral</span><span class="tag">Walk-in</span><span class="tag">Existing Customer</span>
+          </div>
+          <p class="highlight">Marketing becomes measurable: source → enquiry → appointment → customer → repeat visit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="deliverables">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Monthly scope.</h2>
+          <p>A practical execution plan designed for consistency, local visibility, lead generation, automation and measurable business outcomes.</p>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead><tr><th>Area</th><th>Monthly Scope</th></tr></thead>
+            <tbody>
+              <tr><td>Social media strategy</td><td>Complete</td></tr>
+              <tr><td>Reels</td><td>Approx. 8</td></tr>
+              <tr><td>Static posts / carousels</td><td>8–12</td></tr>
+              <tr><td>Stories</td><td>Regular</td></tr>
+              <tr><td>Editing, captions & posting</td><td>Included</td></tr>
+              <tr><td>Monthly offer / service campaigns</td><td>2–3</td></tr>
+              <tr><td>Meta Ads management</td><td>Included</td></tr>
+              <tr><td>Ad creatives</td><td>Included</td></tr>
+              <tr><td>Lead CRM management</td><td>Included</td></tr>
+              <tr><td>WhatsApp API setup & integration</td><td>Included</td></tr>
+              <tr><td>WhatsApp automation workflows</td><td>Included</td></tr>
+              <tr><td>Appointment & lead follow-up automation</td><td>Included</td></tr>
+              <tr><td>Customer reactivation campaigns</td><td>Included</td></tr>
+              <tr><td>Google Business optimisation</td><td>Included</td></tr>
+              <tr><td>Review growth strategy</td><td>Included</td></tr>
+              <tr><td>Monthly analytics & growth review</td><td>Included</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>What success will be measured on.</h2>
+          <p>The focus stays on business metrics that matter to a salon — not vanity metrics alone.</p>
+        </div>
+        <div class="kpi-grid">
+          <div class="kpi reveal"><strong>Enquiries</strong><span>New potential customers generated</span></div>
+          <div class="kpi reveal"><strong>Appointments</strong><span>Bookings created from marketing</span></div>
+          <div class="kpi reveal"><strong>Conversions</strong><span>Actual customers acquired</span></div>
+          <div class="kpi reveal"><strong>Revenue</strong><span>Business attributable to campaigns</span></div>
+          <div class="kpi reveal"><strong>Repeat Visits</strong><span>Customers successfully retained</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <div class="cta-box reveal">
+          <h2>Makeover by Kratika should not just look active online.</h2>
+          <p>It should have a connected system that attracts the right audience, responds faster, manages every lead, converts more appointments and keeps customers coming back.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="investment">
+      <div class="wrap investment">
+        <div class="investment-card reveal">
+          <span class="eyebrow">Proposed Monthly Investment</span>
+          <h2>₹10,000 / month</h2>
+          <p>Complete growth management covering social media, content, Meta ads management, WhatsApp API setup & automation, CRM integration, lead management, customer retention, Google visibility, review strategy and monthly reporting.</p>
+        </div>
+        <div class="note reveal">
+          <h3>Commercial note</h3>
+          <p><strong>Meta advertising spend is separate</strong> and can be decided based on campaign objectives and monthly budget.</p>
+          <p><strong>WhatsApp API platform/message usage charges are separate</strong> where applicable. API setup, integration, automation workflows and management are included in the service scope.</p>
+          <p>Any paid creator/model, production, influencer, SMS or other third-party software cost — if required — will be discussed separately before execution.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Prepared for Makeover by Kratika • Satna</span>
+      <span>Complete Growth, Lead Management & WhatsApp Automation Proposal</span>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if(entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
